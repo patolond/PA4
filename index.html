@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hamburguesa & tacos | Inicio</title>
+  <title>Hamburguesa & Tacos | Inicio</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-   <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom sticky-top">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom sticky-top">
     <div class="container">
       <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
-        <i class="bi bi-cup-hot-fill text-danger fs-4"></i>
-        <span>Hamburguesa & tacos</span>
+        <i class="bi bi-fire text-danger fs-4"></i>
+        <span>Hamburguesa & Tacos</span>
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
         <span class="navbar-toggler-icon"></span>
@@ -34,21 +34,21 @@
     </div>
   </nav>
   <header>
-    <div id="carruselComida" class="carousel slide" data-bs-ride="carousel"> 
+    <div id="carruselComida" class="carousel slide" data-bs-ride="carousel">
       <div class="carousel-indicators">
         <button type="button" data-bs-target="#carruselComida" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
         <button type="button" data-bs-target="#carruselComida" data-bs-slide-to="1" aria-label="Slide 2"></button>
-        <button type="button" data-bs-target="#carruselComida" data-bs-slide-to="2" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carruselComida" data-bs-slide-to="2" aria-label="Slide 3"></button>
       </div>
       <div class="carousel-inner">
         <div class="carousel-item active">
-          <img src="img/carruzel.jpg" class="d-block w-100 img-fluid img-carrusel" alt="carruzel_img">
+          <img src="img/carruzel.jpg" class="d-block w-100 img-carrusel" alt="carruzel">
         </div>
         <div class="carousel-item">
-          <img src="img/carruzel2.jpeg" class="d-block w-100 img-fluid img-carrusel" alt="carruzel_img">
+          <img src="img/carruzel2.jpeg" class="d-block w-100 img-carrusel" alt="carruzel">
         </div>
         <div class="carousel-item">
-          <img src="img/carruzel3.jpg" class="d-block w-100 img-fluid img-carrusel" alt="carruzel_img">
+          <img src="img/carruzel3.jpg" class="d-block w-100 img-carrusel" alt="carruzel">
         </div>
       </div>
       <button class="carousel-control-prev" type="button" data-bs-target="#carruselComida" data-bs-slide="prev">
@@ -63,137 +63,135 @@
   </header>
   <main>
     <section class="py-5 bg-secondary text-white border-top">
-  <div class="container">
-    <div class="text-center mb-4">
-      <h1 class="fw-bold text-uppercase text-dark">Hamburguesas y tacos</h1>
-      <p class="lead text-light">Las mejores Hamburguesas y tacos que existen</p>
-      <div class="d-flex justify-content-center gap-2 mt-3">
-        <a href="contactos.html" class="btn btn-success">
-          <i class="bi bi-chat-dots-fill me-1"></i> Escríbenos
-        </a>
-        <!-- Se cambió btn-outline-secondary por btn-outline-light para que sea visible -->
-        <a href="nosotros.html" class="btn btn-outline-light bloque-borde bg-white text-dark">Nosotros</a>
-      </div>
-    </div>
-    <div class="row g-4 justify-content-center mt-2">
-      <!-- Bloque 1: Se agregó bg-white text-dark para devolverle el fondo blanco -->
-      <div class="col-md-4">
-        <div class="bloque-borde bg-white text-dark rounded p-4 text-center h-100 d-flex flex-column justify-content-center">
-          <i class="bi bi-award-fill text-warning fs-1 mb-2"></i>
-          <h5 class="fw-bold"></h5>
-          <p class="text-muted small mb-0">-Calidad excelente y preparacion de alto nivel</p>
-          <p class="text-muted small mb-0">-Carnes seleccionadas, tortillas al momento y salsas preparadas en casa con sabor auténtico.</p>
-        </div>
-      </div>
-      <!-- Bloque 2 -->
-      <div class="col-md-6">
-        <div class="bg-dark text-white rounded p-4 h-100 d-flex flex-column justify-content-between">
-          <div>
-            <span class="text-warning fw-bold text-uppercase small">Promoción de temporada</span>
-            <h4 class="fw-bold mt-1">Combo Parrillero & Tacos</h4>
-            <p class="small text-light">Lleva tu hamburguesa artesanal con orden de tacos y papas crujientes incluidas.</p>
-          </div>
-          <div class="btn-group w-50" role="group" aria-label="Opciones de pack">
-            <a href="" class="btn btn-light btn-sm">Individual</a>
-            <a href="" class="btn btn-outline-light btn-sm">Dúo</a>
-            <a href="" class="btn btn-outline-light btn-sm">Familiar</a>
+      <div class="container">
+        <div class="text-center mb-4">
+          <h1 class="fw-bold text-uppercase text-dark">Hamburguesas y tacos</h1>
+          <p class="lead text-light">Las mejores hamburguesas y tacos que existen</p>
+          <div class="d-flex justify-content-center gap-2 mt-3">
+            <a href="contactos.html" class="btn btn-success">
+              <i class="bi bi-chat-dots-fill me-1"></i> Escríbenos
+            </a>
+            <a href="nosotros.html" class="btn btn-outline-light bloque-borde bg-white text-dark">Nosotros</a>
           </div>
         </div>
+        <div class="row g-4 justify-content-center mt-2">
+          <div class="col-md-4">
+            <div class="bloque-borde bg-white text-dark rounded p-4 text-center h-100 d-flex flex-column justify-content-center">
+              <i class="bi bi-award-fill text-warning fs-1 mb-2"></i>
+              <h5 class="fw-bold">Calidad en cada bocado</h5>
+              <p class="text-muted small mb-1">Preparación al momento con atención a cada detalle.</p>
+              <p class="text-muted small mb-0">Carnes seleccionadas, tortillas frescas y salsas de la casa.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="bg-dark text-white rounded p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <span class="text-warning fw-bold text-uppercase small">Promoción de temporada</span>
+                <h4 class="fw-bold mt-1">Combo Parrillero & Tacos</h4>
+                <p class="small text-light">Lleva tu hamburguesa artesanal con orden de tacos y papas crujientes incluidas.</p>
+              </div>
+              <div class="btn-group w-75 w-md-50" role="group" aria-label="Opciones de pack">
+                <a href="contactos.html" class="btn btn-light btn-sm">Individual</a>
+                <a href="contactos.html" class="btn btn-outline-light btn-sm">Dúo</a>
+                <a href="contactos.html" class="btn btn-outline-light btn-sm">Familiar</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
-    <!-- FAVORITOS DE LA CASA -->
+    </section>
     <section class="py-5 bg-secondary">
       <div class="container">
+        <h2 class="text-center fw-bold text-uppercase mb-4">Favoritos de la casa</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="bloque-borde bg-white rounded p-3 text-center h-100 d-flex flex-column justify-content-between">
+              <div>
+                <img src="img/images.jpg" alt="Hamburguesa Clásica" class="rounded mb-3 img-producto">
+                <h5 class="fw-bold text-uppercase">Hamburguesa Clásica</h5>
+                <p class="text-muted small">Carne a la parrilla, queso cheddar fundido, tocino y salsa especial de la casa.</p>
+              </div>
+              <div class="d-grid gap-2 mt-3">
+                <a href="contactos.html" class="btn btn-info text-dark">Más información</a>
+                <a href="contactos.html" class="btn btn-primary">Pedir ahora</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="bloque-borde bg-white rounded p-3 text-center h-100 d-flex flex-column justify-content-between">
+              <div>
+                <img src="img/tacos al pastot.jpg" alt="Tacos al Pastor" class="rounded mb-3 img-producto">
+                <h5 class="fw-bold text-uppercase">Tacos al Pastor</h5>
+                <p class="text-muted small">Tortillas de maíz con carne marinada, piña asada, cilantro y cebolla fresca.</p>
+              </div>
+              <div class="d-grid gap-2 mt-3">
+                <a href="contactos.html" class="btn btn-info text-dark">Más información</a>
+                <a href="contactos.html" class="btn btn-primary">Pedir ahora</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="bloque-borde bg-white rounded p-3 text-center h-100 d-flex flex-column justify-content-between">
+              <div>
+                <img src="img/mixto.jpg" alt="Box Mixto Especial" class="rounded mb-3 img-producto">
+                <h5 class="fw-bold text-uppercase">Box Mixto Especial</h5>
+                <p class="text-muted small">Mini hamburguesas y tacos variados ideales para compartir en grupo o eventos.</p>
+              </div>
+              <div class="d-grid gap-2 mt-3">
+                <a href="contactos.html" class="btn btn-info text-dark">Más información</a>
+                <a href="contactos.html" class="btn btn-primary">Pedir ahora</a>
+              </div>
+            </div>
+          </div>
+        </div>
         <h3 class="text-center fw-bold text-uppercase mt-5 mb-4">Bebidas</h3>
         <div class="row g-4 justify-content-center">
           <div class="col-12 col-md-4">
             <div class="bloque-borde bg-white rounded p-3 text-center h-100 d-flex flex-column justify-content-between">
               <div>
-                <img src="img/limonada.jpg" alt="Limonada Frozen con Hierba Luisa" class="img-fluid rounded mb-3 img-producto">
+                <img src="img/limonada.jpg" alt="Limonada Frozen con Hierba Luisa" class="rounded mb-3 img-producto">
                 <h5 class="fw-bold text-uppercase">Limonada Frozen</h5>
                 <p class="text-muted small">Refrescante limonada helada con toque de hierba luisa, ideal para acompañar.</p>
               </div>
-              <a href="contactos.html" class="btn btn-info text-dark w-100">Más información</a>
-              <br>
-              <a href="contactos.html" class="btn btn-primary w-100">Pedir ahora</a>
+              <div class="d-grid gap-2 mt-3">
+                <a href="contactos.html" class="btn btn-info text-dark">Más información</a>
+                <a href="contactos.html" class="btn btn-primary">Pedir ahora</a>
+              </div>
             </div>
           </div>
           <div class="col-12 col-md-4">
             <div class="bloque-borde bg-white rounded p-3 text-center h-100 d-flex flex-column justify-content-between">
               <div>
-                <img src="img/chica morada.jpg" alt="Chicha Morada Artesanal" class="img-fluid rounded mb-3 img-producto">
+                <img src="img/chica morada.jpg" alt="Chicha Morada Artesanal" class="rounded mb-3 img-producto">
                 <h5 class="fw-bold text-uppercase">Chicha Morada</h5>
                 <p class="text-muted small">Bebida tradicional bien fría con maíz morado, piña, canela y clavo de olor.</p>
               </div>
-              <a href="contactos.html" class="btn btn-info text-dark w-100">Más información</a>
-              <br>
-              <a href="contactos.html" class="btn btn-primary w-100">Pedir ahora</a>
+              <div class="d-grid gap-2 mt-3">
+                <a href="contactos.html" class="btn btn-info text-dark">Más información</a>
+                <a href="contactos.html" class="btn btn-primary">Pedir ahora</a>
+              </div>
             </div>
           </div>
-          <!-- Bebida 3 (Nueva) -->
           <div class="col-12 col-md-4">
             <div class="bloque-borde bg-white rounded p-3 text-center h-100 d-flex flex-column justify-content-between">
               <div>
-                <img src="img/bebidas heladas.jpg" alt="Gaseosa Bien Helada" class="img-fluid rounded mb-3 img-producto">
+                <img src="img/bebidas heladas.jpg" alt="Gaseosa Bien Helada" class="rounded mb-3 img-producto">
                 <h5 class="fw-bold text-uppercase">Gaseosas Heladas</h5>
                 <p class="text-muted small">Variedad de sabores personales y en botella bien fríos para acompañar tu combo.</p>
               </div>
-              <a href="contactos.html" class="btn btn-info text-dark w-100">Más información</a>
-              <br>
-              <a href="contactos.html" class="btn btn-primary w-100">Pedir ahora</a>
-            </div>
-          </div>
-        <h2 class="text-center fw-bold text-uppercase mb-4">Favoritos de la casa</h2>
-        <div class="row g-4">
-          <!-- Producto 1 -->
-          <div class="col-12 col-md-4">
-            <div class="bloque-borde bg-white rounded p-3 text-center h-100 d-flex flex-column justify-content-between">
-              <div>
-                <img src="img/images.jpg" alt="Hamburguesa Clásica" class="img-fluid rounded mb-3 img-producto">
-                <h5 class="fw-bold text-uppercase">Hamburguesa Clásica</h5>
-                <p class="text-muted small">Carne a la parrilla, queso cheddar fundido, tocino y salsa especial de la casa.</p>
+              <div class="d-grid gap-2 mt-3">
+                <a href="contactos.html" class="btn btn-info text-dark">Más información</a>
+                <a href="contactos.html" class="btn btn-primary">Pedir ahora</a>
               </div>
-              <a href="contactos.html" class="btn btn-info text-dark w-100">Más información</a>
-              <br>
-              <a href="contactos.html" class="btn btn-primary w-100">Pedir ahora</a>
-            </div>
-          </div>
-          <!-- Producto 2 -->
-          <div class="col-12 col-md-4">
-            <div class="bloque-borde bg-white rounded p-3 text-center h-100 d-flex flex-column justify-content-between">
-              <div>
-                <img src="img/tacos al pastot.jpg" alt="Tacos al Pastor" class="img-fluid rounded mb-3 img-producto">
-                <h5 class="fw-bold text-uppercase">Tacos al Pastor</h5>
-                <p class="text-muted small">Tortillas de maíz con carne marinada, piña asada, cilantro y cebolla fresca.</p>
-              </div>
-              <a href="contactos.html" class="btn btn-info text-dark w-100">Más información</a>
-              <br>
-              <a href="contactos.html" class="btn btn-primary w-100">Pedir ahora</a>
-            </div>
-          </div>
-          <!-- Producto 3 -->
-          <div class="col-12 col-md-4">
-            <div class="bloque-borde bg-white rounded p-3 text-center h-100 d-flex flex-column justify-content-between">
-              <div>
-                <img src="img/mixto.jpg" alt="Box Mixto Especial" class="img-fluid rounded mb-3 img-producto">
-                <h5 class="fw-bold text-uppercase">Box Mixto Especial</h5>
-                <p class="text-muted small">Mini hamburguesas y tacos variados ideales para compartir en grupo o eventos.</p>
-              </div>
-              <a href="contactos.html" class="btn btn-info text-dark w-100">Más información</a>
-              <br>
-              <a href="contactos.html" class="btn btn-primary w-100">Pedir ahora</a>
             </div>
           </div>
         </div>
       </div>
     </section>
   </main>
-  <!-- FOOTER -->
   <footer class="bg-dark text-white py-3">
     <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
-      <span class="small"><i class="bi bi-cup-hot me-1"></i> Hamburguesa & tacos — Todos los derechos reservados.</span>
+      <span class="small"><i class="bi bi-fire me-1"></i> Hamburguesa & Tacos — Todos los derechos reservados.</span>
       <div class="d-flex gap-2">
         <a href="https://www.facebook.com/photo/?fbid=1678890046876236&set=a.749182459847004" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm"><i class="bi bi-facebook"></i> Facebook</a>
         <a href="https://www.instagram.com/carnivor.hamb.y.tacos/" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm"><i class="bi bi-instagram"></i> Instagram</a>
