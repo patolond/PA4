@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hamburguesa & tacos | Nosotros</title>
+  <title>Hamburguesa & Tacos | Nosotros</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="estilo.css">
@@ -11,89 +11,90 @@
 <body>
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom sticky-top">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html">
-        <i class="bi bi-cup-hot-fill text-danger"></i> Hamburguesa & tacos
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-fire text-danger fs-4"></i>
+        <span>Hamburguesa & Tacos</span>
       </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="menuPrincipal">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link active fw-bold" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active fw-bold" aria-current="page" href="nosotros.html">Nosotros</a></li>
           <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
         </ul>
       </div>
     </div>
   </nav>
   <section class="py-5 bg-secondary text-center">
-  <div class="container">
-    <h1 class="fw-bold text-uppercase text-dark">Orígenes</h1>
-    <p class="lead text-light">Sabor a la parrilla, recetas cuidadas y porciones generosas en cada pedido</p>
-    <div class="bloque-borde bg-white text-dark rounded-4 shadow p-4 p-md-5 text-start mt-4 ">
-      <div class="row g-4 align-items-center">
-        <div class="col-12 col-md-6">
-          <img src="img/nosotros.jpg" alt="Hamburguesa & tacos" class="img-fluid rounded-3 w-100 img-producto">
-        </div>
-        <div class="col-12 col-md-6">
-          <h2 class="fw-bold mb-3">¿Quiénes somos?</h2>
-          <p class="text-dark">En <strong>Hamburguesa & Tacos</strong> reunimos lo mejor de dos clásicos infaltables: hamburguesas jugosas preparadas al momento y tacos llenos de sabor con salsas y guarniciones frescas.</p>
-          <p class="fst-italic text-muted small mb-4">"Cuidamos cada detalle desde la selección de ingredientes hasta la entrega, para que disfrutes tanto en una salida casual como en reuniones o eventos con amigos y familia."</p>
-          <a href="contactos.html" class="btn btn-primary px-4 py-2">
-            <i class="bi bi-bag-check-fill me-1"></i> Solicitar Pedido
-          </a>
+    <div class="container">
+      <h1 class="fw-bold text-uppercase text-dark">Orígenes</h1>
+      <p class="lead text-light">Sabor a la parrilla, recetas cuidadas y porciones generosas en cada pedido</p>
+      <div class="bloque-borde bg-white text-dark rounded-4 shadow p-4 p-md-5 text-start mt-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-md-6">
+            <img src="img/nosotros.jpg" alt="Hamburguesa & Tacos" class="rounded-3 w-100 img-producto">
+          </div>
+          <div class="col-12 col-md-6">
+            <h2 class="fw-bold mb-3">¿Quiénes somos?</h2>
+            <p class="text-dark">En <strong>Hamburguesa & Tacos</strong> reunimos lo mejor de dos clásicos infaltables: hamburguesas jugosas preparadas al momento y tacos llenos de sabor con salsas y guarniciones frescas.</p>
+            <p class="fst-italic text-muted small mb-4">"Cuidamos cada detalle desde la selección de ingredientes hasta la entrega, para que disfrutes tanto en una salida casual como en reuniones o eventos con amigos y familia."</p>
+            <a href="contactos.html" class="btn btn-primary px-4 py-2">
+              <i class="bi bi-bag-check-fill me-1"></i> Solicitar Pedido
+            </a>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
   <section class="py-5 bg-secondary">
     <div class="container">
       <h2 class="text-center fw-bold text-uppercase text-dark mb-4">Nuestros pilares</h2>
       <div class="row g-4 text-center">
-          <div class="col-12 col-md-4">
-            <div class="bloque-borde bg-white rounded p-4 h-100">
-              <i class="bi bi-fire text-danger fs-1 mb-2 d-block"></i>
-              <h5 class="fw-bold text-uppercase">Cocción al momento</h5>
-              <p class="text-muted small mb-0">Preparamos cada hamburguesa, orden de tacos y box mixto al instante para conservar su textura y sabor.</p>
-            </div>
+        <div class="col-12 col-md-4">
+          <div class="bloque-borde bg-white rounded p-4 h-100">
+            <i class="bi bi-fire text-danger fs-1 mb-2 d-block"></i>
+            <h5 class="fw-bold text-uppercase">Cocción al momento</h5>
+            <p class="text-muted small mb-0">Preparamos cada hamburguesa, orden de tacos y box mixto al instante para conservar su textura y sabor.</p>
           </div>
-          <div class="col-12 col-md-4">
-            <div class="bloque-borde bg-white rounded p-4 h-100">
-              <i class="bi bi-basket2-fill text-warning fs-1 mb-2 d-block"></i>
-              <h5 class="fw-bold text-uppercase">Ingredientes frescos</h5>
-              <p class="text-muted small mb-0">Trabajamos con insumos seleccionados a diario, vegetales frescos y bebidas preparadas para acompañar.</p>
-            </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="bloque-borde bg-white rounded p-4 h-100">
+            <i class="bi bi-basket2-fill text-warning fs-1 mb-2 d-block"></i>
+            <h5 class="fw-bold text-uppercase">Ingredientes frescos</h5>
+            <p class="text-muted small mb-0">Trabajamos con insumos seleccionados a diario, vegetales frescos y bebidas preparadas para acompañar.</p>
           </div>
-          <div class="col-12 col-md-4">
-            <div class="bloque-borde bg-white rounded p-4 h-100">
-              <i class="bi bi-people-fill text-primary fs-1 mb-2 d-block"></i>
-              <h5 class="fw-bold text-uppercase">Hecho para compartir</h5>
-              <p class="text-muted small mb-0">Opciones individuales, dúo, familiares y boxes especiales pensados para cada ocasión.</p>
-            </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="bloque-borde bg-white rounded p-4 h-100">
+            <i class="bi bi-people-fill text-primary fs-1 mb-2 d-block"></i>
+            <h5 class="fw-bold text-uppercase">Hecho para compartir</h5>
+            <p class="text-muted small mb-0">Opciones individuales, dúo, familiares y boxes especiales pensados para cada ocasión.</p>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
   <section class="py-5 bg-secondary">
     <div class="container">
       <h2 class="text-center fw-bold text-uppercase text-dark mb-4">Nuestro equipo</h2>
-      <div class="row g-4 justify-content-center text-center">
-        <div class="col-12 col-md-5">
+      <div class="row g-4 text-center">
+        <div class="col-12 col-md-4">
           <div class="bloque-borde bg-white text-dark rounded p-3 h-100 shadow-sm">
             <img src="img/perfil.jpg" alt="Jose Perez" class="img-fluid rounded-circle mb-3 img-equipo">
             <h5 class="fw-bold mb-1">Jose Perez</h5>
-            <p class="text-muted small mb-0">Chef de comida rapida</p>
+            <p class="text-muted small mb-0">Chef de comida rápida</p>
           </div>
         </div>
-        <div class="col-12 col-md-5">
+        <div class="col-12 col-md-4">
           <div class="bloque-borde bg-white text-dark rounded p-3 h-100 shadow-sm">
             <img src="img/perfil2.jpg" alt="Juan Dominguez" class="img-fluid rounded-circle mb-3 img-equipo">
             <h5 class="fw-bold mb-1">Juan Dominguez</h5>
             <p class="text-muted small mb-0">Supervisor de cocina</p>
           </div>
         </div>
-        <div class="col-12 col-md-5">
+        <div class="col-12 col-md-4">
           <div class="bloque-borde bg-white text-dark rounded p-3 h-100 shadow-sm">
             <img src="img/perfil3.jpg" alt="Roberth Gonzales" class="img-fluid rounded-circle mb-3 img-equipo">
             <h5 class="fw-bold mb-1">Roberth Gonzales</h5>
@@ -103,9 +104,9 @@
       </div>
     </div>
   </section>
- <footer class="bg-dark text-white py-3">
+  <footer class="bg-dark text-white py-3">
     <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
-      <span class="small"><i class="bi bi-cup-hot me-1"></i> Hamburguesa & tacos — Todos los derechos reservados.</span>
+      <span class="small"><i class="bi bi-fire me-1"></i> Hamburguesa & Tacos — Todos los derechos reservados.</span>
       <div class="d-flex gap-2">
         <a href="https://www.facebook.com/photo/?fbid=1678890046876236&set=a.749182459847004" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm"><i class="bi bi-facebook"></i> Facebook</a>
         <a href="https://www.instagram.com/carnivor.hamb.y.tacos/" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm"><i class="bi bi-instagram"></i> Instagram</a>
