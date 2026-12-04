@@ -1,17 +1,35 @@
-/* Imagen del carrusel en index.html */
-
 #carruselComida {
   background-color: #000000;
 }
 .img-carrusel {
+  width: 100%;
   height: 450px;
   object-fit: cover;
+  object-position: center;
+  display: block;
+}
+@media (max-width: 768px) {
+  .img-carrusel {
+    height: 260px;
+  }
+}
+.carousel-indicators [data-bs-target] {
+  width: 30px;
+  height: 4px;
+  background-color: #ffffff;
+  opacity: 0.75;
+  border-top: 0;
+  border-bottom: 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+.carousel-indicators .active {
+  opacity: 1;
+  background-color: #ffffff;
 }
 .img-producto {
   width: 100%;
-  max-height: 350px;
-  object-fit:cover;
-
+  height: 350px;
+  object-fit: contain;
 }
 .img-equipo {
   width: 150px;
@@ -26,7 +44,6 @@
   transform: translateY(-3px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
-/* Mapa responsivo en contactos.html */
 .mapa-contacto {
   width: 100%;
   height: 350px;
